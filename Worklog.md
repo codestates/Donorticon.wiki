@@ -1,0 +1,98 @@
+## Suyoung Kim
+* Role: Team Leader
+* Position: Full-Stack
+* Stack:
+
+<details>
+<summary>🧑🏻‍💻 Contribution</summary>
+<div markdown="1">
+<h3>Common</h3>
+  <li>여기에 입력하세요</li>
+  <li>여기에 입력하세요</li>
+<h3>Front</h3>
+  <ul>
+    <li>소셜로그인<li>
+    <ul>
+      <li>구글로그인</li>
+      <li>카카오로그인</li>
+    </ul>
+</ul>
+<h3>Server</h3>
+<h3>Database</h3>
+<h3>Deploy</h3>
+</div>
+</details>
+
+## Tia Hwang
+* Role: Team Member
+* Position: Full-Stack
+* Stack:
+<details>
+<summary>👩🏻‍💻 Contribution</summary>
+<div markdown="1">
+<h3>Common</h3>
+  <li>여기에 입력하세요</li>
+  <li>여기에 입력하세요</li>
+<h3>Front</h3>
+  <ul>
+    <li>소셜로그인<li>
+    <ul>
+      <li>구글로그인</li>
+      <li>카카오로그인</li>
+    </ul>
+</ul>
+<h3>Server</h3>
+<h3>Database</h3>
+<h3>Deploy</h3>
+</div>
+</details>
+
+## Jinhyeok Heo
+* Role: Team Member
+* Position: Front-End
+* Stack:
+
+<details>
+<summary>🧑🏻‍💻 Contribution</summary>
+<div markdown="1">
+<h3>Common</h3>
+  <li>여기에 입력하세요</li>
+  <li>여기에 입력하세요</li>
+<h3>Front</h3>
+  <ul>
+    <li>소셜로그인<li>
+    <ul>
+      <li>구글로그인</li>
+      <li>카카오로그인</li>
+    </ul>
+</ul>
+<h3>Server</h3>
+<h3>Database</h3>
+<h3>Deploy</h3>
+</div>
+</details>
+
+## Homin Kim
+* Role: Team Member
+* Position: Back-End
+* Stack:
+
+<details>
+<summary>🧑🏻‍💻 Contribution</summary>
+<div markdown="1">
+<h3>Common</h3>
+  <li>여기에 입력하세요</li>
+  <li>여기에 입력하세요</li>
+<h3>Front</h3>
+  <ul>
+    <li>소셜로그인<li>
+    <ul>
+      <li>구글로그인</li>
+      <li>카카오로그인</li>
+    </ul>
+</ul>
+<h3>Server</h3>
+<h3>Database</h3>
+<h3>Deploy</h3>
+</div>
+</details>
