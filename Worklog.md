@@ -1,11 +1,11 @@
-## Suyoung Kim 
+## 🧑🏻‍💻 Suyoung Kim 
 * Role: Team Leader
 * Position: Full-Stack
 * Stack:
 * [Github](https://github.com/seanswim)
 
 <details>
-<summary>🧑🏻‍💻 Contribution</summary>
+<summary>⭐️ Contribution</summary>
 <div markdown="1">
 <h3>Common</h3>
 <ul>
@@ -27,14 +27,14 @@
 </div>
 </details>
 
-## Tia Hwang
+## 👩🏻‍💻 Tia Hwang
 * Role: Team Member
 * Position: Full-Stack
 * Stack:
 * [Github](https://github.com/tiatiahwang)
 
 <details>
-<summary>👩🏻‍💻 Contribution</summary>
+<summary>⭐️ Contribution</summary>
 <div markdown="1">
 <h3>Common</h3>
 <ul>
@@ -56,14 +56,14 @@
 </div>
 </details>
 
-## Jinhyeok Heo
+## 🧑🏻‍💻 Jinhyeok Heo
 * Role: Team Member
 * Position: Front-End
 * Stack:
 * [Github](https://github.com/Jin-hyeok2)
 
 <details>
-<summary>🧑🏻‍💻 Contribution</summary>
+<summary>⭐️ Contribution</summary>
 <div markdown="1">
 <h3>Common</h3>
 <ul>
@@ -85,14 +85,14 @@
 </div>
 </details>
 
-## Homin Kim
+##🧑🏻‍💻 Homin Kim
 * Role: Team Member
 * Position: Back-End
 * Stack:
 * [Github](https://github.com/mubarmig)
 
 <details>
-<summary>🧑🏻‍💻 Contribution</summary>
+<summary>⭐️ Contribution</summary>
 <div markdown="1">
 <h3>Common</h3>
 <ul>
