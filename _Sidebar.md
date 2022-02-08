@@ -1,6 +1,6 @@
 * [Home](https://github.com/codestates/Donorticon/wiki)
 
-* Team
+* Team  
   * [Worklog](https://github.com/codestates/Donorticon/wiki/Worklog)
   * [Team Rule](https://github.com/codestates/Donorticon/wiki/Team-rule)
 
