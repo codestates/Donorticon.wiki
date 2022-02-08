@@ -7,7 +7,7 @@
 * Plan
   * [Requirements](https://github.com/codestates/Donorticon/wiki/Requirements)
   * [DB schema]()
-  * [Wireframe]()
+  * [Wireframe](https://miro.com/app/board/uXjVOOjWveo=/?invite_link_id=824672739661)
   * [API Documentation]()
 
 * Tech
