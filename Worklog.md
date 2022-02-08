@@ -85,7 +85,7 @@
 </div>
 </details>
 
-##🧑🏻‍💻 Homin Kim
+## 🧑🏻‍💻 Homin Kim
 * Role: Team Member
 * Position: Back-End
 * Stack:
