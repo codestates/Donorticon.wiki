@@ -5,7 +5,7 @@
 [🏠 Donorticon Homepage](https://github.com/codestates/Donorticon)
 
 ## Logo
-(https://user-images.githubusercontent.com/90431155/153131981-e4551c61-0c43-4419-ad8c-4877fe5c96ff.png)
+[로고](https://user-images.githubusercontent.com/90431155/153131981-e4551c61-0c43-4419-ad8c-4877fe5c96ff.png)
 
 ## Feature
 * 키워드 선택으로 원하는 분야에 기프티콘을 기부할 수 있습니다.  
