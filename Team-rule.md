@@ -58,10 +58,10 @@
 * prettier(v9.2.0)   
 ```
 {
-    "tabWidth": 2, <br>  
-    "singleQuote": true, <br>  
-    "semi": true, <br>
-    "trailingComma": "all",  <br>
-    "printWidth": 80   <br>
+    "tabWidth": 2,  
+    "singleQuote": true, 
+    "semi": true, 
+    "trailingComma": "all",  
+    "printWidth": 80   
   }
 ```
