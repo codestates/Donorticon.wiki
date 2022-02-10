@@ -48,3 +48,20 @@
 * 제목은 영문 기준 50자 이내로 작성
 * 제목 첫글자를 대문자로 작성
 * 제목 끝에 . 금지
+
+## 📕 Development
+
+### 🔖 Environment & setup
+
+* npm(v8.1.0)
+* node(v16.13.2)
+* prettier(v9.2.0)   
+```
+{
+    "tabWidth": 2, <br>  
+    "singleQuote": true, <br>  
+    "semi": true, <br>
+    "trailingComma": "all",  <br>
+    "printWidth": 80   <br>
+  }
+```
