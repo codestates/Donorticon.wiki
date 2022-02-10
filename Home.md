@@ -1,5 +1,5 @@
 # 💛 Donorticon
-> 버려지는 기프티콘으로 사회취약계층에게 뜻깊은 기부를 할 수 있는 Donorticon.  
+> 사용하지 않는 기프티콘으로 사회취약계층에게 뜻깊은 기부를 할 수 있는 Donorticon.  
 > 도움을 주고픈 복지사/단체를 선택하고 기프티콘을 나누어 주세요.
 
 [🏠 Donorticon Homepage](https://github.com/codestates/Donorticon)
