@@ -55,9 +55,12 @@
 
 * npm(v8.1.0)
 * node(v16.13.2)
+* express(v4.17.2)
+* mysql(v2.18.1)
 * react(v17.0.2)
 * redux(v4.1.2)
-* styled-components(v5,3,3)
+* socket.io(v4.4.1)
+* styled-components(v5.3.3)
 * prettier(v9.2.0)   
 ```
 {
