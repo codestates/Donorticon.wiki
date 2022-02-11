@@ -32,5 +32,6 @@
 
 # 🧐 Nightmare
 * 기프티콘 사용 가능 여부 검사
+* Typescript 사용
 * 관리자 계정 생성  
   * Helper 등록 인증
