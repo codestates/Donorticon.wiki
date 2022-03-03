@@ -19,7 +19,7 @@
 ## 📕 Git Rules
 
 ### 🔖 Git Flow
-![gitflow](https://user-images.githubusercontent.com/90431155/152923052-479de0cd-16ac-4e15-b6ec-05488569f411.png)
+![gitflow](https://user-images.githubusercontent.com/90431155/156505265-fb96cccd-d4aa-4285-997a-6166aef5c82c.png)
 
 ### 🔖 Branch Name
 
