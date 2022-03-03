@@ -12,4 +12,4 @@
   * [API Documentation](https://throughworld97.gitbook.io/untitled/)
 
 * Tech
-  * [Stack](https://github.com/codestates/Donorticon/Stack)
+  * [Stack](https://github.com/codestates/Donorticon/wiki/Stack)
