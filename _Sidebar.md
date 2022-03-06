@@ -6,7 +6,7 @@
 
 * Plan
   * [Requirements](https://github.com/codestates/Donorticon/wiki/Requirements)
-  * [DB schema](https://dbdiagram.io/d/620359a585022f4ee560d912)
+  * [DB schema](https://github.com/codestates/Donorticon/wiki/DB-Schema)
   * [Flow Chart](https://github.com/codestates/Donorticon/wiki/Flow-Chart)
   * [Wireframe](https://miro.com/app/board/uXjVOOjWveo=/?invite_link_id=824672739661)
   * [API Documentation](https://throughworld97.gitbook.io/untitled/)
