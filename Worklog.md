@@ -153,28 +153,105 @@
   <li>Pagination 기능</li>
   <li>
     <details>
-<summary>Giver</summary>
-<ul>
-  <li>연탄 포인트에 따른, 연탄 사진과 점수 출력</li>
-  <li>연탄 포인트 문구 옆의 물음표 아이콘에 마우스를 가져가거나 클릭시, 연탄 포인트에 대한 설명 문구 뜨도록 설정</li>
-  <li>기부한 Gifticon이 없을 경우, Helper List 페이지로 이동하는 기부 버튼 출력</li>
-</ul>
-</details>
+    <summary>Giver</summary>
+    <ul>
+      <li>연탄 포인트에 따른, 연탄 사진과 점수 출력</li>
+      <li>연탄 포인트 문구 옆의 물음표 아이콘에 마우스를 가져가거나 클릭시, 연탄 포인트에 대한 설명 문구 뜨도록 설정</li>
+      <li>기부한 Gifticon이 없을 경우, Helper List 페이지로 이동하는 기부 버튼 출력</li>
+    </ul>
+    </details>
   </li>
-<li>
+  <li>
     <details>
-<summary>Helper</summary>
-<ul>
-  <li>기부 받은 Gifticon이 없을 경우, 안내 문구 출력</li>
-  <li>기부 받은 Gifticon이 있을 경우, 기부 받은 Gifticon 총 갯수에 대해 문구 출력</li>
+    <summary>Helper</summary>
+    <ul>
+      <li>기부 받은 Gifticon이 없을 경우, 안내 문구 출력</li>
+      <li>기부 받은 Gifticon이 있을 경우, 기부 받은 Gifticon 총 갯수에 대해 문구 출력</li>
+    </ul>
+    </details>
+  </li>
 </ul>
 </details>
+<details>
+<summary>Gifticon Detail Page</summary>
+<ul>
+  <li>
+    <details>
+      <summary>Giver</summary>
+      <ul>
+        <li>기부한 Gifticon의 상태(사용함/수락함/확인중/거절됨/만료됨) 확인 가능</li>
+        <li>기부한 Gifticon의 상태가 사용함인 경우,</li>
+        <ul>
+          <li>Helper가 보낸 인증 사진이 있는 경우, 인증 사진 출력</li>
+          <li>Helper가 보낸 인증 사진이 없는 경우, noimage 이미지 출력</li>
+        </ul>
+      </ul>
+    </details>
+  </li>
+  <li>
+    <details>
+      <summary>Helper</summary>
+      <ul>
+        <li>Gifticon 상태를 사용함/수락함/거절됨/만료됨으로 변경 가능</li>
+        <li>Gifticon 신고시,</li>
+        <ul>
+          <li>모달창으로 상태 변경 불가에 대한 안내</li>
+          <li>해당 Giver의 연탄 포인트 -1점 벌점 부여</li>
+        </ul>
+        <li>Gifticon 상태를 신고됨/거절됨/만료됨으로 변경시, Gifticon 이미지가 noaccess 이미지로 변경됨</li>
+        <li>Gifticon 상태를 거절됨으로 변경시,</li>
+        <ul>
+          <li>모달창으로 상태 변경 불가에 대한 안내</li>
+          <li>거절 메세지 전송 기능</li>
+        </ul>
+        <li>Gifticon 상태를 사용함으로 변경시, 최대 5개(5점)까지 해당 Giver에게 연탄 포인트 부여</li>
+      </ul>
+    </details>
   </li>
 </ul>
 </details>
 <h3>Server</h3>
-<h3>Database</h3>
-<h3>Deploy</h3>
+<details>
+<summary>Nodemailer</summary>
+<ul>
+  <li>HTML을 이용해 인증 이메일 템플릿 설정</li>
+</ul>
+</details>
+<details>
+<summary>SignIn</summary>
+<ul>
+  <li>구글 로그인</li>
+  <li>카카오 로그인</li>
+</ul>
+</details>
+<details>
+<summary>Helper List</summary>
+<ul>
+  <li>Helper 목록</li>
+  <li>기프티콘 필터링</li>
+  <li>Pagination</li>
+</ul>
+</details>
+<details>
+<summary>Gifticon List</summary>
+<ul>
+  <li>기프티콘 정보 불러오기</li>
+  <li>기프티콘 필터링</li>
+  <li>Pagination</li>
+</ul>
+</details>
+<details>
+<summary>Gifticon Detail</summary>
+<ul>
+  <li>기프티콘 상태 변경</li>
+  <li>연탄 포인트 저장</li>
+  <li>기프티콘을 종류별로 필터링해서 해당 기프티콘이 필요한 Helper에게 기프티콘을 기부할 수 있어요.</li>
+  <li>Giver는 기프티콘을 기부하며 Helper에게 감사메세지를 함께 보낼 수 있어요.</li>
+  <li>Helper는 취약계층 지원활동에 기부받은 기프티콘을 사용할 수 있어요.</li>
+  <li>사용할 수 없는 기프티콘을 기부 받은 Helper는 해당 기프티콘을 신고할 수 있어요.</li>
+  <li>기프티콘을 사용한 후 Helper는 Giver에게 사용 인증 사진과 감사메세지를 보낼 수 있어요.</li>
+</ul>
+</details>
 </div>
 </details>
 
@@ -190,9 +267,41 @@
 <h3>Common</h3>
 <ul>
   <li>WireFrame 작성</li>
-  <li>여기에 입력하세요</li>
 </ul>
 <h3>Front</h3>
+<details>
+<summary>Modal</summary>
+<ul>
+  <li>재사용이 가능한 Modal 컴포넌트 제작</li>
+</ul>
+</details>
+<details>
+<summary>Router</summary>
+<ul>
+  <li>로그인 상태에 따라 유저가 로그인이 필요한 페이지로 직접 접근 시 랜딩페이지 이동</li>
+</ul>
+</details>
+<details>
+<summary>SignIn page</summary>
+<ul>
+  <li>Giver</li>
+  <ul>
+    <li>일반 로그인</li>
+    <li>게스트 로그인</li>
+  </ul>
+  <li>Helper</li>
+  <ul>
+    <li>일반 로그인</li>
+    <li>게스트 로그인</li>
+  </ul>
+</ul>
+</details>
+<details>
+<summary>SignUp page</summary>
+<ul>
+  <li>로그인 상태에 따라 유저가 로그인이 필요한 페이지로 직접 접근 시 랜딩페이지 이동</li>
+</ul>
+</details>
 <ul>
   <li>소셜로그인
      <ul>
