@@ -86,7 +86,7 @@
 ## 🧑🏻‍💻 Homin Kim
 * Role: Team Member
 * Position: Back-End
-* Stack:
+* Stack: Node.js, Sequelize, JWT
 * [Github](https://github.com/mubarmig)
 
 <details>
@@ -97,17 +97,41 @@
   <li>WireFrame 작성</li>
   <li>API 문서 작성</li>
 </ul>
-<h3>Front</h3>
+<h3>Back</h3>
+
+<h3>Server</h3>
 <ul>
-  <li>소셜로그인
+  <li>회원가입
      <ul>
-       <li>구글로그인</li>
-       <li>카카오로그인</li>
+       <li>giver</li>
+       <li>helper</li>
      </ul>
   </li>
+  <li>로그인
+    <ul>
+      <li>giver</li>
+      <li>helper</li>
+      <li>게스트</li>
+    </ul>
+  </li>
+  <li>마이페이지
+    <ul>
+      <li>giver</li>
+      <li>helper</li>
+    </ul>
+  </li>
+  <li>helper detail 페이지
+    <ul>
+      <li>지원 취약계층 조회</li>
+      <li>지원받고 싶은 기프티콘 조회</li>
+      <li>갤러리 사진 조회</li>
+    </ul>
+  </li>
 </ul>
-<h3>Server</h3>
 <h3>Database</h3>
-<h3>Deploy</h3>
+  <ul>
+    <li>모델 생성</li>
+    <li>로컬 환경에서 테스트할 더미 데이터 생성</li>
+  </ul>
 </div>
 </details>
