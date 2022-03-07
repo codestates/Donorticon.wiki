@@ -244,12 +244,8 @@
 <summary>Gifticon Detail</summary>
 <ul>
   <li>기프티콘 상태 변경</li>
+  <li>기프티콘 신고</li>
   <li>연탄 포인트 저장</li>
-  <li>기프티콘을 종류별로 필터링해서 해당 기프티콘이 필요한 Helper에게 기프티콘을 기부할 수 있어요.</li>
-  <li>Giver는 기프티콘을 기부하며 Helper에게 감사메세지를 함께 보낼 수 있어요.</li>
-  <li>Helper는 취약계층 지원활동에 기부받은 기프티콘을 사용할 수 있어요.</li>
-  <li>사용할 수 없는 기프티콘을 기부 받은 Helper는 해당 기프티콘을 신고할 수 있어요.</li>
-  <li>기프티콘을 사용한 후 Helper는 Giver에게 사용 인증 사진과 감사메세지를 보낼 수 있어요.</li>
 </ul>
 </details>
 </div>
@@ -299,18 +295,57 @@
 <details>
 <summary>SignUp page</summary>
 <ul>
-  <li>로그인 상태에 따라 유저가 로그인이 필요한 페이지로 직접 접근 시 랜딩페이지 이동</li>
+  <li>Giver</li>
+  <ul>
+    <li>유저 입력 정보 유효성 검사</li>
+    <li>회원 정보 입력 후 유효성 검사 미통과 항목에 관하여 입력창 아래 경고 메세지 출력</li>
+  </ul>
+  <li>Helper</li>
+  <ul>
+    <li>유저 입력 정보 유효성 검사</li>
+    <li>수집 정보에 따른 렌더링 화면 변경</li>
+    <li>회원 정보 수집 단계에 따른 진행 현황 보기 기능</li>
+    <li>우편 번호 및 주소 검색 기능</li>
+    <li>회원 정보 입력 후 유효성 검사 미통과 항목에 관하여 입력창 아래 경고 메세지 출력</li>
+  </ul>
 </ul>
 </details>
+<details>
+<summary>Mypage</summary>
 <ul>
-  <li>소셜로그인
-     <ul>
-       <li>구글로그인</li>
-       <li>카카오로그인</li>
-     </ul>
-  </li>
+  <li>Giver</li>
+  <ul>
+    <li>유저 정보 수정 기능 및 항목별 유효성 검사</li>
+    <li>프로필 사진 수정 기능</li>
+  </ul>
+  <li>Helper</li>
+  <ul>
+    <li>유저 정보 수정 기능 및 항목별 유효성 검사</li>
+    <li>갤러리 및 프로필 사진 수정 기능</li>
+  </ul>
 </ul>
+</details>
+<details>
+<summary>Helper Detail Page</summary>
+<ul>
+  <li>헬퍼 회원 정보 노출</li>
+  <li>헬퍼 활동 지역에 따른 지도 및 마커 표시 기능</li>
+</ul>
+</details>
+<details>
+<summary>JWT</summary>
+<ul>
+  <li>토큰 만료 시 자동 로그아웃</li>
+</ul>
+</details>
 <h3>Server</h3>
+<details>
+<summary>JWT</summary>
+<ul>
+  <li>Access Token 유효성 검사</li>
+  <li>Access Token 만료시</li>
+</ul>
+</details>
 <h3>Database</h3>
 <h3>Deploy</h3>
 </div>
