@@ -1,7 +1,7 @@
-## 🧑🏻‍💻 Suyoung Kim 
+## 🧑🏻‍💻 팀장: 김수영
 * Role: Team Leader
 * Position: Full-Stack
-* Stack:
+* Stack: React, Redux-Toolkit, Styled-ComponentsNode.js, Nodemailer, Express, Sequelize, MySql, MySql, Socket.io, AWS
 * [Github](https://github.com/seanswim)
 
 <details>
@@ -13,27 +13,84 @@
   <li>WireFrame 작성</li>
 </ul>
 <h3>Front</h3>
+<details>
+<summary>Landing Page</summary>
 <ul>
-  <li>Landing Page 구현
-     <ul>
-       <li>scroll 위치에 따라 기프티콘 수 0에서부터 시작하여 전체수가 보이게 인터렉션 적용</li>
-     </ul>
-  </li>
+  <li>랜딩 페이지 컴포넌트 제작</li>
+  <li>랜딩 페이지 CSS</li>
+  <li>scroll 위치에 따라 기프티콘 수 0부터 전체수가 보이도록 인터렉션 적용</li>
+  <li>기부 버튼을 랜딩 페이지에 고정</li>
 </ul>
+</details>
+<details>
+<summary>Modal</summary>
+<ul>
+  <li>이미지 업로드 모달 컴포넌트 제작</li>
+  <li>Drag & Drop 기능</li>
+  <li>이미지와 함께 메세지 전송 가능</li>
+  <li>이미지가 없는 경우, 기부 버튼 비활성화</li>
+</ul>
+</details>
+<details>
+<summary>Helper Detail Page</summary>
+<ul>
+  <li>이미지 슬라이드 컴포넌트 제작</li>
+  <li>기부하기 버튼을 클릭하면, 이미지 업로드 모달창을 이용해 Gifticon 기부 가능</li>
+</ul>
+</details>
+<details>
+<summary>DM Page</summary>
+<ul>
+  <li>Gifticon 기부시 DM Room 생성</li>
+  <li>DM 페이지를 통해 채팅 가능</li>
+  <li>DM 페이지를 통해 이미지 공유 가능</li>
+  <li>DM 페이지 컴포넌트 제작</li>
+  <li>DM 페이지 CSS</li>
+</ul>
+</details>
+<details>
+<summary>Gifticon Detail Page</summary>
+<details>
+<summary>Helper</summary>
+<ul>
+  <li>Gifticon 상태를 사용함으로 변경시,</li>
+  <ul>
+    <li>인증 사진 업로드</li>
+    <li>감사 메세지 전송</li>
+  </ul>
+  <li>감사 메세지 전송시, DM 페이지에서 확인 가능</li>
+</ul>
+</details>
+</details>
 <h3>Server</h3>
+<ul>
+<li>Nodemailer를 이용한 이메일 인증</li>
+<li>S3 이미지 업로드 </li>
+<li>Socket.io를 이용한 채팅기능 구현</li>
+</ul>
 <h3>Deploy</h3>
+<details>
+<summary>AWS 배포</summary>
+<ul>
+  <li>EC2 / S3 / RDS 설정</li>
+  <li>Cloudfront 세팅 </li>
+  <li>도메인 구매 및 인증서 발급</li>
+  <li>클라이언트 및 서버 HTTPS 배포</li>
+</ul>
+</details>
 </div>
 </details>
 
 ## 👩🏻‍💻 Tia Hwang
 * Role: Team Member
 * Position: Full-Stack
-* Stack: Nodejs, MySql, Sequelize, React, Redux, Redux-toolkit, Styled-components
+* Stack: React, Redux-toolkit, Styled-components, Nodejs, Sequelize, MySql 
 * [Github](https://github.com/tiatiahwang)
 
 <details>
 <summary>⭐️ Contribution</summary>
 <div markdown="1">
+모든 페이지 반응형 구현
 <h3>Common</h3>
 <ul>
   <li>GitHub README.MD 작성</li>
@@ -41,13 +98,80 @@
   <li>WireFrame 최종 수정</li>
 </ul>
 <h3>Front</h3>
+<details>
+<summary>Landing Page</summary>
 <ul>
-    <li>Landing Page 구현
-     <ul>
-       <li>메인(홈) 화면인 서비스 기능 설명 및 반응형 구현</li>
-     </ul>
+  <li>랜딩 페이지 디자인 및 애니메이션 최종 수정</li>
+</ul>
+</details>
+<details>
+<summary>Header/Footer</summary>
+<ul>
+  <li>매 페이지마다 상단과 하단에 고정 위치</li>
+  <li>state를 이용해서 로그인/로그아웃시 Header 문구 변경</li>
+  <li>팀 GitHub 과 Notion 링크, 개인 GitHub 링크 Footer에 추가</li>
+</ul>
+</details>
+<details>
+<summary>Loader</summary>
+<ul>
+  <li>아래의 경우에 Loader 컴포넌트가 몇 초간 뜨도록 설정</li>
+  <ul>
+    <li>회원가입 후 이메일 인증시</li>
+    <li>이메일 인증을 하지 않고 로그인 시도할 때</li>
+    <li>Helper List 페이지 접속시</li>
+    <li>Helper Detail 페이지 접속시</li>
+    <li>Mypage 페이지 접속시</li>
+    <li>Gifticon List 페이지 접속시</li>  
+  </ul>
+</ul>
+</details>
+<details>
+<summary>SignIn page</summary>
+<details>
+<summary>Giver</summary>
+<ul>
+  <li>구글 로그인</li>
+  <li>카카오 로그인</li>
+</ul>
+</details>
+</details>
+<details>
+<summary>Helper List Page</summary>
+<ul>
+  <li>Helper 카테고리 필터링 기능</li>
+  <li>Gifticon 카테고리 필터링 기능</li>
+  <li>선택한 카테고리에 해당되는 Helper가 없을 경우, 안내 문구 출력</li>
+  <li>Pagination 기능</li>
+</ul>
+</details>
+<details>
+<summary>Gifticon List Page</summary>
+<ul>
+  <li>Gifticon 상태 필터링 기능 </li>
+  <li>선택한 Gifticon 상태에 해당되는 Gifticon이 없을 경우, 안내 문구 출력</li>
+  <li>Pagination 기능</li>
+  <li>
+    <details>
+<summary>Giver</summary>
+<ul>
+  <li>연탄 포인트에 따른, 연탄 사진과 점수 출력</li>
+  <li>연탄 포인트 문구 옆의 물음표 아이콘에 마우스를 가져가거나 클릭시, 연탄 포인트에 대한 설명 문구 뜨도록 설정</li>
+  <li>기부한 Gifticon이 없을 경우, Helper List 페이지로 이동하는 기부 버튼 출력</li>
+</ul>
+</details>
+  </li>
+<li>
+    <details>
+<summary>Helper</summary>
+<ul>
+  <li>기부 받은 Gifticon이 없을 경우, 안내 문구 출력</li>
+  <li>기부 받은 Gifticon이 있을 경우, 기부 받은 Gifticon 총 갯수에 대해 문구 출력</li>
+</ul>
+</details>
   </li>
 </ul>
+</details>
 <h3>Server</h3>
 <h3>Database</h3>
 <h3>Deploy</h3>
