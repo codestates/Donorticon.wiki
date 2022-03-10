@@ -237,7 +237,7 @@
 
 ## 🧑🏻‍💻 Jinhyeok Heo
 * Role: Team Member
-* Position: Front-End
+* Position: Full-Stack
 * Stack:React, Redux-Toolkit, Styled-Components, Node.js, JWT, Sequelize, Mysql
 * [Github](https://github.com/Jin-hyeok2)
 
