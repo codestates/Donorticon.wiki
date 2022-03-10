@@ -1,7 +1,7 @@
 ## 🧑🏻‍💻 팀장: 김수영
 * Role: Team Leader
 * Position: Full-Stack
-* Stack: React, Redux-Toolkit, Styled-ComponentsNode.js, Nodemailer, Express, Sequelize, MySql, MySql, Socket.io, AWS
+* Stack: React, Redux-Toolkit, Styled-ComponentsNode.js, Nodemailer, Express, Sequelize, MySql, Socket.io, AWS
 * [Github](https://github.com/seanswim)
 
 <details>
